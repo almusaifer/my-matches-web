@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!-- لا dir هنا: يزيح عناصر Flutter المخفية (حقول الإدخال وقارئ الشاشة) عن مكانها المرئي. -->
+<html lang="ar">
 <head>
   <base href="./">
   <meta charset="UTF-8">
@@ -15,20 +16,61 @@
   <link rel="icon" type="image/png" href="icons/icon-192.png">
   <link rel="manifest" href="manifest.json">
   <style>
-    html, body { margin: 0; height: 100%; background: #CC0001; }
+    html, body { margin: 0; height: 100%; background: #CC0001; overscroll-behavior: none; }
     #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
       justify-content: center; gap: 16px; color: #fff; font: bold 22px system-ui, sans-serif; }
     #loading img { width: 96px; border-radius: 22px; }
     #loading small { font-size: 14px; font-weight: normal; }
+    #loading button, #update button { font: bold 15px system-ui, sans-serif; border: 0; border-radius: 20px;
+      padding: 10px 22px; background: #fff; color: #CC0001; }
+    #update { position: fixed; z-index: 10; left: 12px; right: 12px; top: calc(6px + env(safe-area-inset-top));
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px;
+      border-radius: 14px; background: #2A0A0C; color: #fff; font: 15px system-ui, sans-serif; }
   </style>
 </head>
 <body>
-  <div id="loading"><img src="icons/icon-192.png" alt=""><span>مبارياتي</span><small>جارٍ التحميل...</small></div>
+  <div id="loading" dir="rtl"><img src="icons/icon-192.png" alt=""><span>مبارياتي</span><small>جارٍ التحميل...</small></div>
   <script>
-    addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+    const loading = () => document.getElementById('loading');
+    addEventListener('flutter-first-frame', () => loading()?.remove());
+
+    // ضعف الاتصال: رسالة وزر بدل شاشة تحميل لا تنتهي.
+    function offerRetry(text) {
+      const box = loading();
+      if (!box) return;
+      box.querySelector('small').textContent = text;
+      if (box.querySelector('button')) return;
+      const button = document.createElement('button');
+      button.textContent = 'إعادة المحاولة';
+      button.onclick = () => location.reload();
+      box.append(button);
+    }
+    addEventListener('error', (e) => {
+      if (e.target?.tagName === 'SCRIPT') offerRetry('تعذّر التحميل. تحقق من الاتصال بالإنترنت.');
+    }, true);
+    setTimeout(() => offerRetry('التحميل أبطأ من المعتاد...'), 25000);
+
     // يقلل احتمال أن يمسح المتصفح بيانات التطبيق عند امتلاء الذاكرة.
     navigator.storage?.persist?.();
-    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+    if ('serviceWorker' in navigator) {
+      const updating = !!navigator.serviceWorker.controller;
+      navigator.serviceWorker.register('sw.js').then((registration) => {
+        // التطبيق المضاف إلى الشاشة الرئيسية قد يبقى مفتوحاً أياماً.
+        document.addEventListener('visibilitychange', () => {
+          if (!document.hidden) registration.update().catch(() => {});
+        });
+      }).catch(() => {});
+      // لا يُعاد التحميل تلقائياً حتى لا يضيع نموذج لم يُحفظ.
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!updating || document.getElementById('update')) return;
+        const bar = document.createElement('div');
+        bar.id = 'update';
+        bar.dir = 'rtl';
+        bar.innerHTML = '<span>تتوفر نسخة أحدث من التطبيق</span><button>تحديث</button>';
+        bar.querySelector('button').onclick = () => location.reload();
+        document.body.append(bar);
+      });
+    }
   </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
