@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="./">
+  <meta charset="UTF-8">
+  <title>مبارياتي</title>
+  <meta name="description" content="إدارة المباريات والمستحقات">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#CC0001">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="مبارياتي">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #CC0001; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
+      justify-content: center; gap: 16px; color: #fff; font: bold 22px system-ui, sans-serif; }
+    #loading img { width: 96px; border-radius: 22px; }
+    #loading small { font-size: 14px; font-weight: normal; }
+  </style>
+</head>
+<body>
+  <div id="loading"><img src="icons/icon-192.png" alt=""><span>مبارياتي</span><small>جارٍ التحميل...</small></div>
+  <script>
+    addEventListener('flutter-first-frame', () => document.getElementById('loading')?.remove());
+    // يقلل احتمال أن يمسح المتصفح بيانات التطبيق عند امتلاء الذاكرة.
+    navigator.storage?.persist?.();
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

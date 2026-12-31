@@ -1,0 +1,3102 @@
+{
+ "version": 1,
+ "collected_on": "2026-12-31",
+ "default_season": "2026-2027",
+ "competitions": [
+  {
+   "id": "comp_nbh_premier",
+   "name": "دوري ناصر بن حمد الممتاز",
+   "kind": "league",
+   "region": "البحرين",
+   "season": "2026-2027",
+   "priority_rule": "linked",
+   "sort_order": 10
+  },
+  {
+   "id": "comp_bh_first",
+   "name": "دوري الدرجة الأولى البحريني",
+   "kind": "league",
+   "region": "البحرين",
+   "season": "2026-2027",
+   "priority_rule": "linked",
+   "sort_order": 20
+  },
+  {
+   "id": "comp_gulf_clubs",
+   "name": "دوري الأندية الخليجية",
+   "kind": "continental",
+   "region": "الخليج العربي",
+   "season": "2026-2027",
+   "priority_rule": "gulf",
+   "sort_order": 30
+  },
+  {
+   "id": "comp_asian",
+   "name": "البطولات الآسيوية",
+   "kind": "continental",
+   "region": "آسيا",
+   "season": "2026-2027",
+   "priority_rule": "linked",
+   "sort_order": 40
+  }
+ ],
+ "clubs": [
+  {
+   "id": "club_bh_muharraq",
+   "ar": "المحرق",
+   "en": "Al-Muharraq",
+   "country": "البحرين",
+   "aliases": [
+    "المحرق البحريني",
+    "Muharraq"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_riffa",
+   "ar": "الرفاع",
+   "en": "Al-Riffa",
+   "country": "البحرين",
+   "aliases": [
+    "الرفاع الغربي",
+    "Riffa"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_khaldiya",
+   "ar": "الخالدية",
+   "en": "Al-Khaldiya",
+   "country": "البحرين",
+   "aliases": [
+    "Khalidiya"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_ahli",
+   "ar": "الأهلي",
+   "en": "Al-Ahli Manama",
+   "country": "البحرين",
+   "aliases": [
+    "أهلي المنامة",
+    "الأهلي البحريني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_malkiya",
+   "ar": "المالكية",
+   "en": "Malkiya",
+   "country": "البحرين",
+   "aliases": [
+    "Al-Malikiya"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_najma",
+   "ar": "النجمة",
+   "en": "Al-Najma",
+   "country": "البحرين",
+   "aliases": [
+    "Al Najma Manama"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_hidd",
+   "ar": "الحد",
+   "en": "Al-Hidd",
+   "country": "البحرين",
+   "aliases": [
+    "Hidd"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_sitra",
+   "ar": "سترة",
+   "en": "Sitra",
+   "country": "البحرين",
+   "aliases": [
+    "سترة البحريني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_aali",
+   "ar": "عالي",
+   "en": "A'Ali",
+   "country": "البحرين",
+   "aliases": [
+    "العالي",
+    "Aali"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_manama",
+   "ar": "المنامة",
+   "en": "Manama",
+   "country": "البحرين",
+   "aliases": [
+    "نادي المنامة"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_eastriffa",
+   "ar": "الرفاع الشرقي",
+   "en": "East Riffa",
+   "country": "البحرين",
+   "aliases": [
+    "الشرقي",
+    "الرفاع الشرقى"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_ettifaq",
+   "ar": "الاتفاق",
+   "en": "Al-Ettifaq (Bahrain)",
+   "country": "البحرين",
+   "aliases": [
+    "الاتفاق البحريني",
+    "اتفاق مقابة",
+    "الاتفاق مقابا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_nbh_premier",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_budaiya",
+   "ar": "البديع",
+   "en": "Budaiya",
+   "country": "البحرين",
+   "aliases": [
+    "Al-Budaiya"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_isatown",
+   "ar": "مدينة عيسى",
+   "en": "Isa Town",
+   "country": "البحرين",
+   "aliases": [
+    "عيسى تاون"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_bahrain",
+   "ar": "البحرين",
+   "en": "Bahrain SC",
+   "country": "البحرين",
+   "aliases": [
+    "نادي البحرين",
+    "Bahrain Club"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_ittihad",
+   "ar": "الاتحاد",
+   "en": "Al-Ittihad (Bahrain)",
+   "country": "البحرين",
+   "aliases": [
+    "الاتحاد البحريني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_hala",
+   "ar": "الحالة",
+   "en": "Al-Hala",
+   "country": "البحرين",
+   "aliases": [
+    "Halat"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_busaiteen",
+   "ar": "البسيتين",
+   "en": "Busaiteen",
+   "country": "البحرين",
+   "aliases": [
+    "Al-Busaiteen"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_shabab",
+   "ar": "الشباب",
+   "en": "Al-Shabab (Bahrain)",
+   "country": "البحرين",
+   "aliases": [
+    "الشباب البحريني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_buri",
+   "ar": "بوري",
+   "en": "Buri",
+   "country": "البحرين",
+   "aliases": [
+    "Boori"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_reef",
+   "ar": "اتحاد الريف",
+   "en": "Etehad Al-Reef",
+   "country": "البحرين",
+   "aliases": [
+    "الريف",
+    "Al-Reef"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_tadamun",
+   "ar": "التضامن",
+   "en": "Al-Tadamun (Bahrain)",
+   "country": "البحرين",
+   "aliases": [
+    "التضامن البحريني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_ummhassam",
+   "ar": "أم الحصم",
+   "en": "Um Al-Hassam",
+   "country": "البحرين",
+   "aliases": [
+    "ام الحصم"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_bh_qalali",
+   "ar": "قلالي",
+   "en": "Qalali",
+   "country": "البحرين",
+   "aliases": [
+    "Galali"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_bh_first",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_hilal",
+   "ar": "الهلال",
+   "en": "Al-Hilal",
+   "country": "السعودية",
+   "aliases": [
+    "الهلال السعودي",
+    "الزعيم"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_nassr",
+   "ar": "النصر",
+   "en": "Al-Nassr",
+   "country": "السعودية",
+   "aliases": [
+    "النصر السعودي",
+    "العالمي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_ahli",
+   "ar": "الأهلي",
+   "en": "Al-Ahli Saudi",
+   "country": "السعودية",
+   "aliases": [
+    "الأهلي السعودي",
+    "أهلي جدة"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_ittihad",
+   "ar": "الاتحاد",
+   "en": "Al-Ittihad",
+   "country": "السعودية",
+   "aliases": [
+    "الاتحاد السعودي",
+    "اتحاد جدة"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_qadsiah",
+   "ar": "القادسية",
+   "en": "Al-Qadsiah",
+   "country": "السعودية",
+   "aliases": [
+    "القادسية السعودي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_taawoun",
+   "ar": "التعاون",
+   "en": "Al-Taawoun",
+   "country": "السعودية",
+   "aliases": [
+    "سكري القصيم"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_neom",
+   "ar": "نيوم",
+   "en": "Neom",
+   "country": "السعودية",
+   "aliases": [
+    "NEOM SC"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_ettifaq",
+   "ar": "الاتفاق",
+   "en": "Al-Ettifaq",
+   "country": "السعودية",
+   "aliases": [
+    "الاتفاق السعودي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_shabab",
+   "ar": "الشباب",
+   "en": "Al-Shabab",
+   "country": "السعودية",
+   "aliases": [
+    "الشباب السعودي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_fateh",
+   "ar": "الفتح",
+   "en": "Al-Fateh",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_fayha",
+   "ar": "الفيحاء",
+   "en": "Al-Fayha",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_hazem",
+   "ar": "الحزم",
+   "en": "Al-Hazem",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_khaleej",
+   "ar": "الخليج",
+   "en": "Al-Khaleej",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_kholood",
+   "ar": "الخلود",
+   "en": "Al-Kholood",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_riyadh",
+   "ar": "الرياض",
+   "en": "Al-Riyadh",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_diriyah",
+   "ar": "الدرعية",
+   "en": "Diriyah",
+   "country": "السعودية",
+   "aliases": [
+    "Al-Diriyah"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_faisaly",
+   "ar": "الفيصلي",
+   "en": "Al-Faisaly",
+   "country": "السعودية",
+   "aliases": [
+    "الفيصلي السعودي",
+    "فيصلي حرمة"
+   ],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_sa_abha",
+   "ar": "أبها",
+   "en": "Abha",
+   "country": "السعودية",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري روشن السعودي",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Saudi Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_ain",
+   "ar": "العين",
+   "en": "Al Ain",
+   "country": "الإمارات",
+   "aliases": [
+    "العين الإماراتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_shababahli",
+   "ar": "شباب الأهلي",
+   "en": "Shabab Al Ahli",
+   "country": "الإمارات",
+   "aliases": [
+    "شباب الأهلي دبي",
+    "الأهلي الإماراتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_wasl",
+   "ar": "الوصل",
+   "en": "Al Wasl",
+   "country": "الإمارات",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_wahda",
+   "ar": "الوحدة",
+   "en": "Al Wahda",
+   "country": "الإمارات",
+   "aliases": [
+    "الوحدة الإماراتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_jazira",
+   "ar": "الجزيرة",
+   "en": "Al Jazira",
+   "country": "الإمارات",
+   "aliases": [
+    "الجزيرة الإماراتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_nasr",
+   "ar": "النصر",
+   "en": "Al Nasr Dubai",
+   "country": "الإمارات",
+   "aliases": [
+    "النصر الإماراتي",
+    "نصر دبي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_ajman",
+   "ar": "عجمان",
+   "en": "Ajman",
+   "country": "الإمارات",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_sharjah",
+   "ar": "الشارقة",
+   "en": "Sharjah",
+   "country": "الإمارات",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_baniyas",
+   "ar": "بني ياس",
+   "en": "Baniyas",
+   "country": "الإمارات",
+   "aliases": [
+    "Bani Yas"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_dhafra",
+   "ar": "الظفرة",
+   "en": "Al Dhafra",
+   "country": "الإمارات",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_kalba",
+   "ar": "كلباء",
+   "en": "Kalba",
+   "country": "الإمارات",
+   "aliases": [
+    "اتحاد كلباء"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_khorfakkan",
+   "ar": "خورفكان",
+   "en": "Khor Fakkan",
+   "country": "الإمارات",
+   "aliases": [
+    "خور فكان"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_hatta",
+   "ar": "حتا",
+   "en": "Hatta",
+   "country": "الإمارات",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_ae_united",
+   "ar": "يونايتد",
+   "en": "United FC",
+   "country": "الإمارات",
+   "aliases": [
+    "دبي يونايتد"
+   ],
+   "memberships": [
+    {
+     "league": "دوري أدنوك للمحترفين",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 UAE Pro League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_sadd",
+   "ar": "السد",
+   "en": "Al Sadd",
+   "country": "قطر",
+   "aliases": [
+    "السد القطري"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_gharafa",
+   "ar": "الغرافة",
+   "en": "Al-Gharafa",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_shamal",
+   "ar": "الشمال",
+   "en": "Al-Shamal",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_rayyan",
+   "ar": "الريان",
+   "en": "Al-Rayyan",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_duhail",
+   "ar": "الدحيل",
+   "en": "Al-Duhail",
+   "country": "قطر",
+   "aliases": [
+    "لخويا"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_qatar",
+   "ar": "قطر",
+   "en": "Qatar SC",
+   "country": "قطر",
+   "aliases": [
+    "نادي قطر"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_ahli",
+   "ar": "الأهلي",
+   "en": "Al Ahli Doha",
+   "country": "قطر",
+   "aliases": [
+    "الأهلي القطري"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_arabi",
+   "ar": "العربي",
+   "en": "Al-Arabi (Qatar)",
+   "country": "قطر",
+   "aliases": [
+    "العربي القطري"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_sailiya",
+   "ar": "السيلية",
+   "en": "Al-Sailiya",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_shahaniya",
+   "ar": "الشحانية",
+   "en": "Al Shahaniya",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_wakrah",
+   "ar": "الوكرة",
+   "en": "Al-Wakrah",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_qa_lusail",
+   "ar": "لوسيل",
+   "en": "Lusail",
+   "country": "قطر",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم قطر",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Qatar Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_kuwait",
+   "ar": "الكويت",
+   "en": "Kuwait SC",
+   "country": "الكويت",
+   "aliases": [
+    "نادي الكويت",
+    "العميد"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_arabi",
+   "ar": "العربي",
+   "en": "Al-Arabi",
+   "country": "الكويت",
+   "aliases": [
+    "العربي الكويتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_kazma",
+   "ar": "كاظمة",
+   "en": "Kazma",
+   "country": "الكويت",
+   "aliases": [
+    "Kazma SC"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_qadsia",
+   "ar": "القادسية",
+   "en": "Qadsia",
+   "country": "الكويت",
+   "aliases": [
+    "القادسية الكويتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_salmiya",
+   "ar": "السالمية",
+   "en": "Al-Salmiya",
+   "country": "الكويت",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_fahaheel",
+   "ar": "الفحيحيل",
+   "en": "Fahaheel",
+   "country": "الكويت",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_jahra",
+   "ar": "الجهراء",
+   "en": "Al-Jahra",
+   "country": "الكويت",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_nasr",
+   "ar": "النصر",
+   "en": "Al-Nasr (Kuwait)",
+   "country": "الكويت",
+   "aliases": [
+    "النصر الكويتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_sahel",
+   "ar": "الساحل",
+   "en": "Al-Sahel",
+   "country": "الكويت",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_shabab",
+   "ar": "الشباب",
+   "en": "Al-Shabab (Kuwait)",
+   "country": "الكويت",
+   "aliases": [
+    "الشباب الكويتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_sulaibikhat",
+   "ar": "الصليبيخات",
+   "en": "Sulaibikhat",
+   "country": "الكويت",
+   "aliases": [
+    "الصليبخات"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_kw_tadamon",
+   "ar": "التضامن",
+   "en": "Al-Tadamon",
+   "country": "الكويت",
+   "aliases": [
+    "التضامن الكويتي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري زين الممتاز",
+     "season": "2026-2027",
+     "source": "الاتحاد الكويتي لكرة القدم، kuwait-fa.org"
+    }
+   ]
+  },
+  {
+   "id": "club_om_seeb",
+   "ar": "السيب",
+   "en": "Al-Seeb",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_om_nahda",
+   "ar": "النهضة",
+   "en": "Al-Nahda",
+   "country": "عُمان",
+   "aliases": [
+    "النهضة العماني"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_om_shabab",
+   "ar": "الشباب",
+   "en": "Al-Shabab (Oman)",
+   "country": "عُمان",
+   "aliases": [
+    "الشباب العماني"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_om_nasr",
+   "ar": "النصر",
+   "en": "Al-Nasr (Oman)",
+   "country": "عُمان",
+   "aliases": [
+    "النصر العماني",
+    "نصر صلالة"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_dhofar",
+   "ar": "ظفار",
+   "en": "Dhofar",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_oman",
+   "ar": "نادي عُمان",
+   "en": "Oman Club",
+   "country": "عُمان",
+   "aliases": [
+    "عمان"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_saham",
+   "ar": "صحم",
+   "en": "Saham",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_sur",
+   "ar": "صور",
+   "en": "Sur",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_sohar",
+   "ar": "صحار",
+   "en": "Sohar",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_samail",
+   "ar": "سمائل",
+   "en": "Samail",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_bahla",
+   "ar": "بهلا",
+   "en": "Bahla",
+   "country": "عُمان",
+   "aliases": [
+    "بهلاء"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_ibri",
+   "ar": "عبري",
+   "en": "Ibri",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_fanja",
+   "ar": "فنجاء",
+   "en": "Fanja",
+   "country": "عُمان",
+   "aliases": [
+    "فنجا"
+   ],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_musannah",
+   "ar": "المصنعة",
+   "en": "Al-Musannah",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري جندال",
+     "season": "2026-2027",
+     "source": "الاتحاد العُماني لكرة القدم عبر جريدة عُمان"
+    }
+   ]
+  },
+  {
+   "id": "club_om_wahda",
+   "ar": "الوحدة",
+   "en": "Al-Wahda (Oman)",
+   "country": "عُمان",
+   "aliases": [
+    "الوحدة العماني"
+   ],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_muscat",
+   "ar": "مسقط",
+   "en": "Muscat",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_nizwa",
+   "ar": "نزوى",
+   "en": "Nizwa",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_mudhaibi",
+   "ar": "المضيبي",
+   "en": "Al-Mudhaibi",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_suwaiq",
+   "ar": "السويق",
+   "en": "Al-Suwaiq",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_bidiya",
+   "ar": "بدية",
+   "en": "Bidiya",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_taliya",
+   "ar": "الطليعة",
+   "en": "Al-Taliya",
+   "country": "عُمان",
+   "aliases": [
+    "الطليعة العماني"
+   ],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_orouba",
+   "ar": "العروبة",
+   "en": "Al-Orouba (Oman)",
+   "country": "عُمان",
+   "aliases": [
+    "العروبة العماني"
+   ],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_om_majees",
+   "ar": "مجيس",
+   "en": "Majees",
+   "country": "عُمان",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري الدرجة الأولى العُماني",
+     "season": "2026-2027",
+     "source": "صحيفة الرؤية العُمانية"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_quwa",
+   "ar": "القوة الجوية",
+   "en": "Al-Quwa Al-Jawiya",
+   "country": "العراق",
+   "aliases": [
+    "الجوية",
+    "الصقور"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_shorta",
+   "ar": "الشرطة",
+   "en": "Al-Shorta",
+   "country": "العراق",
+   "aliases": [
+    "الشرطة العراقي"
+   ],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    },
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_zawraa",
+   "ar": "الزوراء",
+   "en": "Al-Zawraa",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_erbil",
+   "ar": "أربيل",
+   "en": "Erbil",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_talaba",
+   "ar": "الطلبة",
+   "en": "Al-Talaba",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_duhok",
+   "ar": "دهوك",
+   "en": "Duhok",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_zakho",
+   "ar": "زاخو",
+   "en": "Zakho",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_newroz",
+   "ar": "نوروز",
+   "en": "Newroz",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_naft",
+   "ar": "النفط",
+   "en": "Al-Naft",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_naftmaysan",
+   "ar": "نفط ميسان",
+   "en": "Naft Maysan",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_minaa",
+   "ar": "الميناء",
+   "en": "Al-Minaa",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_karma",
+   "ar": "الكرمة",
+   "en": "Al-Karma",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_karkh",
+   "ar": "الكرخ",
+   "en": "Al-Karkh",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_kahrabaa",
+   "ar": "الكهرباء",
+   "en": "Al-Kahrabaa",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_karbala",
+   "ar": "كربلاء",
+   "en": "Karbala",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_diyala",
+   "ar": "ديالى",
+   "en": "Diyala",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_gharraf",
+   "ar": "الغراف",
+   "en": "Al-Gharraf",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_jolan",
+   "ar": "الجولان",
+   "en": "Al-Jolan",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_mosul",
+   "ar": "الموصل",
+   "en": "Al-Mosul",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_iq_ghazshamal",
+   "ar": "غاز الشمال",
+   "en": "Ghaz Al-Shamal",
+   "country": "العراق",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "دوري نجوم العراق",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 Iraq Stars League"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_shaabhadramaut",
+   "ar": "شعب حضرموت",
+   "en": "Al-Shaab Hadramaut",
+   "country": "اليمن",
+   "aliases": [
+    "الشعب الحضرمي"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    },
+    {
+     "competition": "comp_gulf_clubs",
+     "league": "",
+     "season": "2026-2027",
+     "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_tadamunhadramaut",
+   "ar": "تضامن حضرموت",
+   "en": "Al-Tadamun Hadramaut",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_ittihadhadramaut",
+   "ar": "اتحاد حضرموت",
+   "en": "Al-Ittihad Hadramaut",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_ahlisanaa",
+   "ar": "أهلي صنعاء",
+   "en": "Al-Ahli Sana'a",
+   "country": "اليمن",
+   "aliases": [
+    "الأهلي اليمني"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_wahdasanaa",
+   "ar": "وحدة صنعاء",
+   "en": "Al-Wahda Sana'a",
+   "country": "اليمن",
+   "aliases": [
+    "الوحدة صنعاء"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_yarmuk",
+   "ar": "اليرموك",
+   "en": "Al-Yarmuk",
+   "country": "اليمن",
+   "aliases": [
+    "يرموك الروضة"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_orouba",
+   "ar": "العروبة",
+   "en": "Al-Oruba (Yemen)",
+   "country": "اليمن",
+   "aliases": [
+    "العروبة اليمني"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_saddmarib",
+   "ar": "السد مأرب",
+   "en": "Al-Sadd Marib",
+   "country": "اليمن",
+   "aliases": [
+    "السد اليمني"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_fahman",
+   "ar": "فحمان أبين",
+   "en": "Fahman",
+   "country": "اليمن",
+   "aliases": [
+    "فحمان"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_mukalla",
+   "ar": "المكلا",
+   "en": "Al-Mukalla",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_ittihadibb",
+   "ar": "اتحاد إب",
+   "en": "Al-Ittihad Ibb",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_shababbaydaa",
+   "ar": "شباب البيضاء",
+   "en": "Shabab Al-Baydaa",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_hilalhudaydah",
+   "ar": "هلال الحديدة",
+   "en": "Al-Hilal Hudaydah",
+   "country": "اليمن",
+   "aliases": [
+    "الهلال الساحلي"
+   ],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ye_salamgharfa",
+   "ar": "سلام الغرفة",
+   "en": "Salam Al-Garfa",
+   "country": "اليمن",
+   "aliases": [],
+   "memberships": [
+    {
+     "league": "الدوري اليمني للدرجة الأولى",
+     "season": "2025-2026",
+     "source": "الاتحاد اليمني لكرة القدم، yemenfa.co"
+    }
+   ]
+  },
+  {
+   "id": "club_ir_esteghlal",
+   "ar": "استقلال طهران",
+   "en": "Esteghlal",
+   "country": "إيران",
+   "aliases": [
+    "الاستقلال"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_ir_tractor",
+   "ar": "تراكتور",
+   "en": "Tractor",
+   "country": "إيران",
+   "aliases": [
+    "تراكتور تبريز"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_ir_chadormalou",
+   "ar": "تشادرملو",
+   "en": "Chadormalou",
+   "country": "إيران",
+   "aliases": [
+    "شادرملو"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_uz_neftchi",
+   "ar": "نفتشي فرغانة",
+   "en": "Neftchi",
+   "country": "أوزبكستان",
+   "aliases": [
+    "نفتشي"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_uz_pakhtakor",
+   "ar": "باختاكور",
+   "en": "Pakhtakor",
+   "country": "أوزبكستان",
+   "aliases": [
+    "بختاكور"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_uz_nasaf",
+   "ar": "ناساف",
+   "en": "Nasaf",
+   "country": "أوزبكستان",
+   "aliases": [
+    "نساف كارشي"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_jo_hussein",
+   "ar": "الحسين إربد",
+   "en": "Al-Hussein",
+   "country": "الأردن",
+   "aliases": [
+    "الحسين"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_jo_faisaly",
+   "ar": "الفيصلي",
+   "en": "Al-Faisaly (Jordan)",
+   "country": "الأردن",
+   "aliases": [
+    "الفيصلي الأردني"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_tm_arkadag",
+   "ar": "أركاداغ",
+   "en": "Arkadag",
+   "country": "تركمانستان",
+   "aliases": [
+    "اركاداج"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_in_eastbengal",
+   "ar": "إيست بنغال",
+   "en": "East Bengal",
+   "country": "الهند",
+   "aliases": [
+    "ايست بنجال"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_in_goa",
+   "ar": "غوا",
+   "en": "FC Goa",
+   "country": "الهند",
+   "aliases": [
+    "جوا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_kashima",
+   "ar": "كاشيما أنتلرز",
+   "en": "Kashima Antlers",
+   "country": "اليابان",
+   "aliases": [
+    "كاشيما"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_kobe",
+   "ar": "فيسيل كوبي",
+   "en": "Vissel Kobe",
+   "country": "اليابان",
+   "aliases": [
+    "كوبي"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_kashiwa",
+   "ar": "كاشيوا ريسول",
+   "en": "Kashiwa Reysol",
+   "country": "اليابان",
+   "aliases": [
+    "كاشيوا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_kyoto",
+   "ar": "كيوتو سانغا",
+   "en": "Kyoto Sanga",
+   "country": "اليابان",
+   "aliases": [
+    "كيوتو"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_gamba",
+   "ar": "غامبا أوساكا",
+   "en": "Gamba Osaka",
+   "country": "اليابان",
+   "aliases": [
+    "جامبا اوساكا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_jp_machida",
+   "ar": "ماتشيدا زيلفيا",
+   "en": "Machida Zelvia",
+   "country": "اليابان",
+   "aliases": [
+    "ماتشيدا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kr_jeonbuk",
+   "ar": "جيونبوك هيونداي موتورز",
+   "en": "Jeonbuk Hyundai Motors",
+   "country": "كوريا الجنوبية",
+   "aliases": [
+    "جيونبوك",
+    "تشونبوك"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_kr_daejeon",
+   "ar": "دايجون هانا سيتيزن",
+   "en": "Daejeon Hana Citizen",
+   "country": "كوريا الجنوبية",
+   "aliases": [
+    "دايجون"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_kr_pohang",
+   "ar": "بوهانغ ستيلرز",
+   "en": "Pohang Steelers",
+   "country": "كوريا الجنوبية",
+   "aliases": [
+    "بوهانج"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_kr_gangwon",
+   "ar": "غانغوون",
+   "en": "Gangwon FC",
+   "country": "كوريا الجنوبية",
+   "aliases": [
+    "جانجون"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kr_seoul",
+   "ar": "سيول",
+   "en": "FC Seoul",
+   "country": "كوريا الجنوبية",
+   "aliases": [
+    "اف سي سيول"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_th_buriram",
+   "ar": "بوريرام يونايتد",
+   "en": "Buriram United",
+   "country": "تايلاند",
+   "aliases": [
+    "بوريرام"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_th_port",
+   "ar": "بورت",
+   "en": "Port FC",
+   "country": "تايلاند",
+   "aliases": [
+    "بورت بانكوك"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_th_ratchaburi",
+   "ar": "راتشابوري",
+   "en": "Ratchaburi",
+   "country": "تايلاند",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_th_bgpathum",
+   "ar": "بي جي باثوم يونايتد",
+   "en": "BG Pathum United",
+   "country": "تايلاند",
+   "aliases": [
+    "باثوم"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_cn_shanghaiport",
+   "ar": "شنغهاي بورت",
+   "en": "Shanghai Port",
+   "country": "الصين",
+   "aliases": [
+    "شانغهاي بورت"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_cn_beijing",
+   "ar": "بكين غوان",
+   "en": "Beijing Guoan",
+   "country": "الصين",
+   "aliases": [
+    "بكين جوان"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_cn_shenhua",
+   "ar": "شنغهاي شينهوا",
+   "en": "Shanghai Shenhua",
+   "country": "الصين",
+   "aliases": [
+    "شينهوا"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_au_newcastle",
+   "ar": "نيوكاسل جيتس",
+   "en": "Newcastle Jets",
+   "country": "أستراليا",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_au_adelaide",
+   "ar": "أديلايد يونايتد",
+   "en": "Adelaide United",
+   "country": "أستراليا",
+   "aliases": [
+    "اديلايد"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_au_melbournevictory",
+   "ar": "ملبورن فيكتوري",
+   "en": "Melbourne Victory",
+   "country": "أستراليا",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_my_johor",
+   "ar": "جوهور دار التعظيم",
+   "en": "Johor Darul Ta'zim",
+   "country": "ماليزيا",
+   "aliases": [
+    "جوهور",
+    "JDT"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_my_kuching",
+   "ar": "كوتشينغ سيتي",
+   "en": "Kuching City",
+   "country": "ماليزيا",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_vn_hanoipolice",
+   "ar": "كونغ آن هانوي",
+   "en": "Công An Hà Nội",
+   "country": "فيتنام",
+   "aliases": [
+    "شرطة هانوي",
+    "Cong An Hanoi"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا للنخبة",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Elite"
+    }
+   ]
+  },
+  {
+   "id": "club_vn_viettel",
+   "ar": "ذا كونغ فيتيل",
+   "en": "Thể Công-Viettel",
+   "country": "فيتنام",
+   "aliases": [
+    "فيتيل",
+    "Viettel"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_sg_lioncity",
+   "ar": "ليون سيتي سيلرز",
+   "en": "Lion City Sailors",
+   "country": "سنغافورة",
+   "aliases": [
+    "ليون سيتي"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_sg_tampines",
+   "ar": "تامبينس روفرز",
+   "en": "Tampines Rovers",
+   "country": "سنغافورة",
+   "aliases": [
+    "تامبينس"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_hk_kitchee",
+   "ar": "كيتشي",
+   "en": "Kitchee",
+   "country": "هونغ كونغ",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_hk_taipo",
+   "ar": "تاي بو",
+   "en": "Tai Po",
+   "country": "هونغ كونغ",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kh_svayrieng",
+   "ar": "سفاي رينغ",
+   "en": "PKR Svay Rieng",
+   "country": "كمبوديا",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_kh_phnompenh",
+   "ar": "بنوم بنه كراون",
+   "en": "Phnom Penh Crown",
+   "country": "كمبوديا",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_id_persib",
+   "ar": "بيرسيب باندونغ",
+   "en": "Persib",
+   "country": "إندونيسيا",
+   "aliases": [
+    "بيرسيب"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_ph_maniladigger",
+   "ar": "مانيلا ديغر",
+   "en": "Manila Digger",
+   "country": "الفلبين",
+   "aliases": [],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  }
+ ]
+}
