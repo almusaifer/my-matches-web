@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "collected_on": "2026-12-31",
  "default_season": "2026-2027",
  "competitions": [
@@ -364,6 +364,13 @@
      "season": "2026-2027",
      "since": 2,
      "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "source": "جدول دوري NBB الرديف في VAMOS",
+     "since": 4
     }
    ]
   },
