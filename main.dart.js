@@ -144469,10 +144469,10 @@ $1(a){return this.a},
 $S:15}
 A.Zv.prototype={
 H(a){var s,r=null,q=A.C(a).ax,p=q.rx
-q=A.S("\xa9 ALMUSAIFER | All Rights Reserved",r,r,r,r,r,A.cV(r,r,p==null?q.k3:p,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.bB,B.J,r)
+q=A.S("\xa9 2027 ALMUSAIFER | All Rights Reserved",r,r,r,r,r,A.cV(r,r,p==null?q.k3:p,r,r,r,r,r,r,r,r,12,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.bB,B.J,r)
 p=A.C(a).ax
 s=p.rx
-return new A.al(B.a8G,A.b1(A.b([q,B.hr,A.S("\u0646\u0633\u062e\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u063a\u064a\u0631 \u0645\u0639\u062a\u0645\u062f\u0629 \u0631\u0633\u0645\u064a\u0627\u064b \u0645\u0646 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0628\u062d\u0631\u064a\u0646\u064a \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645. \u0627\u0644\u0634\u0639\u0627\u0631\u0627\u062a \u0645\u0644\u0643 \u0644\u0623\u0635\u062d\u0627\u0628\u0647\u0627.",r,r,r,r,r,A.cV(r,r,s==null?p.k3:s,r,r,r,r,r,r,r,r,11.5,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.bB,r,r)],t.p),B.M,r,B.E,B.I,0,B.R),r)}}
+return new A.al(B.a8G,A.b1(A.b([q,B.hr,A.S("\u062c\u0645\u064a\u0639 \u0627\u0644\u062d\u0642\u0648\u0642 \u0645\u062d\u0641\u0648\u0638\u0629 \u0644\u0644\u062a\u0637\u0628\u064a\u0642. \u0627\u0644\u0634\u0639\u0627\u0631\u0627\u062a \u0645\u0644\u0643 \u0644\u0623\u0635\u062d\u0627\u0628\u0647\u0627 \u0648\u062a\u064f\u0633\u062a\u0639\u0645\u0644 \u0628\u0625\u0630\u0646.\n\u0646\u0633\u062e\u0629 \u062a\u062c\u0631\u064a\u0628\u064a\u0629 \u063a\u064a\u0631 \u0645\u0639\u062a\u0645\u062f\u0629 \u0631\u0633\u0645\u064a\u0627\u064b \u0645\u0646 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0628\u062d\u0631\u064a\u0646\u064a \u0644\u0643\u0631\u0629 \u0627\u0644\u0642\u062f\u0645.",r,r,r,r,r,A.cV(r,r,s==null?p.k3:s,r,r,r,r,r,r,r,r,11.5,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),B.bB,r,r)],t.p),B.M,r,B.E,B.I,0,B.R),r)}}
 A.zs.prototype={
 H(a){var s=this,r=null,q=A.b([$.bn7(),new A.DX(8,r)],t.VS)
 return A.eD(r,B.aX,!1,r,!0,B.a8,r,A.eQ(),s.c,r,r,r,r,r,2,A.mT(r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r,r,2,r,s.e,r,r,r,r,r,r,r,r,r,r,r,r,r,s.d,!0,!0,r,r,r,r,r,r,r,r,r,r,r,r,r,r),B.a9,!0,r,!0,r,!1,r,B.b4,r,r,q,r,r,B.r3,r,r,r,1,r,r,!0,"\u2022",r,r,r,new A.aI1(s),r,!1,r,r,!1,r,!0,r,B.b9,r,r,r,r,r,r,r,r,r,r,r,B.bHJ,!0,B.bB,r,B.bk,r,r,r,r)}}
