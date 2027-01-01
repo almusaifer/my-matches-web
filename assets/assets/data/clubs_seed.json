@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "collected_on": "2026-12-31",
  "default_season": "2026-2027",
  "competitions": [
@@ -38,6 +38,38 @@
    "season": "2026-2027",
    "priority_rule": "linked",
    "sort_order": 40
+  },
+  {
+   "id": "comp_bh_kingcup",
+   "name": "كأس جلالة الملك",
+   "kind": "cup",
+   "region": "البحرين",
+   "season": "2026-2027",
+   "priority_rule": "linked",
+   "sort_order": 12,
+   "since": 2,
+   "same_as": [
+    "كأس الملك",
+    "كأس جلالة الملك المعظم",
+    "كأس ملك البحرين",
+    "أغلى الكؤوس"
+   ]
+  },
+  {
+   "id": "comp_bh_reserve",
+   "name": "دوري NBB الرديف",
+   "kind": "league",
+   "region": "البحرين",
+   "season": "2026-2027",
+   "priority_rule": "linked",
+   "sort_order": 24,
+   "since": 2,
+   "same_as": [
+    "دوري الرديف",
+    "الدوري الرديف",
+    "دوري الرديف البحريني",
+    "الرديف"
+   ]
   }
  ],
  "clubs": [
@@ -62,6 +94,20 @@
      "league": "دوري أبطال آسيا 2",
      "season": "2026-2027",
      "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -86,6 +132,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد الخليجي لكرة القدم 24-08-2026 (winwin، مكة، النشرة)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -109,6 +169,20 @@
      "league": "دوري أبطال آسيا 2",
      "season": "2026-2027",
      "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -127,6 +201,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -144,6 +232,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -161,6 +263,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -178,6 +294,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -195,6 +325,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -213,6 +357,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -230,6 +381,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -248,6 +413,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -267,6 +446,20 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج، News of Bahrain)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
+    },
+    {
+     "competition": "comp_bh_reserve",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "أخبار الخليج 31 أكتوبر 2026"
     }
    ]
   },
@@ -284,6 +477,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -301,6 +501,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -319,6 +526,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -336,6 +550,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -353,6 +574,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -370,6 +598,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -387,6 +622,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -404,6 +646,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -422,6 +671,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -439,6 +695,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -456,6 +719,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },
@@ -473,6 +743,13 @@
      "league": "",
      "season": "2026-2027",
      "source": "قرعة الاتحاد البحريني لكرة القدم 2026-2027 (أخبار الخليج)"
+    },
+    {
+     "competition": "comp_bh_kingcup",
+     "league": "",
+     "season": "2026-2027",
+     "since": 2,
+     "source": "نتائج وقرعة كأس جلالة الملك 2026-2027 (البلاد، Futbol24، 365Scores)"
     }
    ]
   },

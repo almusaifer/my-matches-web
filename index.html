@@ -20,6 +20,7 @@
     #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
       justify-content: center; gap: 16px; color: #fff; font: bold 22px system-ui, sans-serif; }
     #loading img { width: 96px; border-radius: 22px; }
+    #loading img.own { height: 132px; width: auto; padding: 14px 18px; background: #FBF8F4; border-radius: 28px; }
     #loading small { font-size: 14px; font-weight: normal; }
     #loading button, #update button { font: bold 15px system-ui, sans-serif; border: 0; border-radius: 20px;
       padding: 10px 22px; background: #fff; color: #CC0001; }
@@ -32,6 +33,10 @@
   <div id="loading" dir="rtl"><img src="icons/icon-192.png" alt=""><span>مبارياتي</span><small>جارٍ التحميل...</small></div>
   <!-- © ALMUSAIFER | All Rights Reserved -->
   <script>
+    try {
+      const own = localStorage.getItem('splash_logo');
+      if (own) Object.assign(document.querySelector('#loading img'), {src: own, className: 'own'});
+    } catch {}
     const loading = () => document.getElementById('loading');
     addEventListener('flutter-first-frame', () => loading()?.remove());
 
