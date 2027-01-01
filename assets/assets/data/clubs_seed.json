@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "collected_on": "2026-12-31",
  "default_season": "2026-2027",
  "competitions": [
@@ -2689,6 +2689,26 @@
      "league": "دوري أبطال آسيا 2",
      "season": "2026-2027",
      "source": "ويكيبيديا: 2026-27 AFC Champions League Two"
+    }
+   ]
+  },
+  {
+   "id": "club_ir_golgohar",
+   "ar": "غل غهر سيرجان",
+   "en": "Gol Gohar",
+   "country": "إيران",
+   "since": 3,
+   "aliases": [
+    "غل غهر",
+    "Gol Gohar Sirjan"
+   ],
+   "memberships": [
+    {
+     "competition": "comp_asian",
+     "league": "دوري أبطال آسيا 2",
+     "season": "2026-2027",
+     "since": 3,
+     "source": "ويكيبيديا: 2026-27 AFC Champions League Two group stage"
     }
    ]
   },
